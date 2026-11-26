@@ -1,0 +1,8 @@
+[
+  { "name": "dag_id",       "type": "STRING",    "mode": "REQUIRED" },
+  { "name": "run_id",       "type": "STRING",    "mode": "REQUIRED" },
+  { "name": "logical_date", "type": "DATE",      "mode": "NULLABLE" },
+  { "name": "status",       "type": "STRING",    "mode": "REQUIRED", "description": "STARTED | SUCCEEDED | FAILED" },
+  { "name": "message",      "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "event_ts",     "type": "TIMESTAMP", "mode": "REQUIRED" }
+]

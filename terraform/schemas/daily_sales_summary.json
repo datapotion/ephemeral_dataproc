@@ -1,0 +1,9 @@
+[
+  { "name": "sales_date",       "type": "DATE",      "mode": "REQUIRED" },
+  { "name": "country",          "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "order_count",      "type": "INT64",     "mode": "NULLABLE" },
+  { "name": "unique_customers", "type": "INT64",     "mode": "NULLABLE" },
+  { "name": "total_quantity",   "type": "INT64",     "mode": "NULLABLE" },
+  { "name": "total_amount",     "type": "NUMERIC",   "mode": "NULLABLE" },
+  { "name": "refreshed_at",     "type": "TIMESTAMP", "mode": "NULLABLE" }
+]

@@ -1,0 +1,15 @@
+[
+  { "name": "order_id",    "type": "STRING",    "mode": "NULLABLE", "description": "Business key" },
+  { "name": "customer_id", "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "product_id",  "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "quantity",    "type": "INT64",     "mode": "NULLABLE" },
+  { "name": "unit_price",  "type": "NUMERIC",   "mode": "NULLABLE" },
+  { "name": "amount",      "type": "NUMERIC",   "mode": "NULLABLE", "description": "quantity * unit_price" },
+  { "name": "currency",    "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "country",     "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "order_ts",    "type": "TIMESTAMP", "mode": "NULLABLE" },
+  { "name": "order_date",  "type": "DATE",      "mode": "NULLABLE" },
+  { "name": "source_file", "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "run_date",    "type": "DATE",      "mode": "NULLABLE", "description": "Airflow logical date (partition)" },
+  { "name": "ingest_ts",   "type": "TIMESTAMP", "mode": "NULLABLE" }
+]

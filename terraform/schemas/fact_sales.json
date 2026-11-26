@@ -1,0 +1,15 @@
+[
+  { "name": "order_id",      "type": "STRING",    "mode": "REQUIRED" },
+  { "name": "customer_id",   "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "product_id",    "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "quantity",      "type": "INT64",     "mode": "NULLABLE" },
+  { "name": "unit_price",    "type": "NUMERIC",   "mode": "NULLABLE" },
+  { "name": "amount",        "type": "NUMERIC",   "mode": "NULLABLE" },
+  { "name": "currency",      "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "country",       "type": "STRING",    "mode": "NULLABLE" },
+  { "name": "order_ts",      "type": "TIMESTAMP", "mode": "NULLABLE" },
+  { "name": "order_date",    "type": "DATE",      "mode": "REQUIRED" },
+  { "name": "last_run_date", "type": "DATE",      "mode": "NULLABLE", "description": "run_date that last touched this row" },
+  { "name": "created_at",    "type": "TIMESTAMP", "mode": "NULLABLE" },
+  { "name": "updated_at",    "type": "TIMESTAMP", "mode": "NULLABLE" }
+]

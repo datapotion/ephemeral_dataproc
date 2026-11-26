@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars (or envs/<env>.tfvars) and adjust.
+project_id  = "managed-spark-poc-v4"
+region      = "us-central1"
+bq_location = "US"
+env         = "dev"
+prefix      = "sales"
+
+# Existing network (not managed here)
+dataproc_subnetwork = "default"
+# dataproc_subnetwork_project = "managed-spark-poc-v4"   # Shared VPC only
+dataproc_network_tags = ["dataproc"]
+
+dataproc_primary_workers = 2
+
+# prod: deletion_protection = true, force_destroy_buckets = false
+deletion_protection   = false
+force_destroy_buckets = true
